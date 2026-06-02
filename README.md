@@ -10,7 +10,7 @@
 
 ## 📌 Overview
 
-This project transformed the vendor SLA payment process for United Airlines domestic operations — a $6M/year workflow that previously required 1–2 months of manual Excel work per cycle — into a fully automated, real-time Spotfire dashboard with SLA-level payment accuracy.
+This project transformed the vendor SLA payment process for United Airlines domestic operations — a $M/year workflow that previously required 1–2 months of manual Excel work per cycle — into a fully automated, real-time Spotfire dashboard with SLA-level payment accuracy.
 
 **Role:** Sole analyst and developer  
 **Domain:** Vendor operations · SLA compliance · Payment processing  

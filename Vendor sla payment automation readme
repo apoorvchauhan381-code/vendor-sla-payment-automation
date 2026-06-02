@@ -1,0 +1,67 @@
+# Vendor SLA Payment Automation
+
+> Replaced a lengthy manual vendor payment process with a fully automated real-time dashboard — serving global airline partners.
+
+## 🧾 Overview
+
+The vendor payment process previously required weeks of manual Excel work per cycle — cross-referencing SLA performance data across multiple global airline partners, calculating penalties and bonuses, and generating reports for finance sign-off.
+
+This project automated the entire pipeline: data ingestion → SLA calculation → dashboard refresh → partner reporting. What took weeks now runs on a scheduled daily refresh with zero manual intervention.
+
+## ⚙️ Pipeline
+
+```
+Raw Ops Data (multi-source)
+         ↓
+   ETL Pipeline (Python + SQL)
+         ↓
+  SLA Scoring Engine
+         ↓
+  Spotfire Dashboard (real-time)
+         ↓
+  Partner Reports (auto-generated)
+```
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Data Processing | Python · Pandas · SQL |
+| ETL | Custom ETL pipeline · Scheduled refresh |
+| Visualisation | Spotfire |
+| Database | PostgreSQL · T-SQL |
+| Reporting | Automated partner-level reports |
+
+## 📊 Results
+
+- ⏱️ Cycle time reduced from weeks → daily automated refresh
+- ✅ Full SLA accuracy — zero reconciliation errors
+- 🤝 Serving multiple global airline partners
+- 👩‍💼 Eliminated all manual analyst involvement in monthly cycle
+- 📉 Significant reduction in finance team workload
+
+## 🗂️ Repository Structure
+
+```
+├── etl/             # Data ingestion and transformation scripts
+├── sla_engine/      # SLA scoring and penalty/bonus calculation logic
+├── sql/             # Core SQL queries and stored procedures
+├── dashboards/      # Spotfire dashboard templates and configs
+├── reports/         # Partner report generation scripts
+├── data/            # Anonymised sample data schemas
+└── README.md
+```
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/apoorvchauhan381-code/vendor-sla-payment-automation
+cd vendor-sla-payment-automation
+pip install -r requirements.txt
+cp config.example.yaml config.yaml  # set DB connection and partner config
+python etl/run_pipeline.py
+```
+
+## 📝 Notes
+
+All vendor names, financial figures, and partner data in sample files are anonymised or fictional.
